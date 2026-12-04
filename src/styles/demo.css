@@ -1,0 +1,4 @@
+.demo-notice{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding:14px 20px;background:#f2ead8;color:#28483d;border-bottom:1px solid #b9af8c;font-size:1rem}
+.demo-notice div{display:grid;gap:3px}.demo-notice strong{font-family:var(--hand);font-size:1.45rem;font-weight:500}.demo-notice span{font-size:.9rem}.demo-notice button,.demo-notice a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border:1px solid #72856c;border-radius:4px;background:transparent;color:inherit;font:inherit;text-decoration:none}.demo-notice button:hover,.demo-notice a:hover{background:#e2e4d1}.public-demo .calendar-layout>.budget-counter{position:absolute}
+@media(max-width:600px){.demo-notice{gap:8px 12px;padding:12px 16px}.demo-notice div{width:100%;text-align:center}.demo-notice span{font-size:.82rem;line-height:1.4}}
+@media(prefers-reduced-motion:reduce){.public-demo *{animation-delay:0ms!important}}

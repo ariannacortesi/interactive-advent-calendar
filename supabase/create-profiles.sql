@@ -1,0 +1,7 @@
+-- After creating exactly two password users in Supabase Auth (admin API/dashboard),
+-- replace UUIDs below with their actual Auth IDs and run in the SQL editor.
+-- Never identify administrators via user-editable user_metadata.
+-- INSERT INTO public.profiles(id,role) VALUES
+--   ('<AUTH_UUID_PLAYER>'::uuid,'player'),
+--   ('<AUTH_UUID_ADMIN>'::uuid,'admin');
+-- The UNIQUE role constraint permits at most one account for each role.
